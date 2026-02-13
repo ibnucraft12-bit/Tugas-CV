@@ -1,0 +1,156 @@
+html {
+    scroll-padding-top: 6rem;
+    scroll-behavior: smooth;
+}
+body {
+    height: 100%;
+    margin: 0;
+    padding-top: 6rem;
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navi{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    top: 0px;
+    width: 100%;
+    height: 6rem;
+    background-color: black;
+    background-image: url(picture/LaManchaLand.webp);
+    background-size: cover;
+    background-position: 0px -50px;
+    box-shadow: 0px 0px 20px 0px red;
+    position: fixed;
+}
+.logo {
+    width: 5px;
+    margin-left: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    transform: scaleX(2);
+    transform-origin: right;
+}
+.nav-menu {
+    display: flex;
+}
+.nav-menu a {
+    font-size: 1.5rem;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+.button {
+    margin-right: 20px;
+    display: grid;
+    place-items: center;
+    padding: 10px 10px;
+    border-radius: 10px;
+    background-color: red;
+}
+.button:hover {
+    background-color: black;
+    box-shadow: 1px 1px 3px 3px red;
+    transition: all 0.3s ease-out;
+}
+.container-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 550px;
+    background-image: url(picture/Myistri.png);
+    background-size: cover; 
+    background-position: 0px -50px;
+    background-repeat: no-repeat;
+}
+.hero p {
+    background: linear-gradient(red, black);
+    background-clip: text;
+    color: transparent;
+    font-size: 10rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+section h1 {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(to right, red, black);
+    background-clip: text;
+    color: transparent;
+}
+.card {
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    margin-top: 1rem;
+    padding-left: 5px ;
+    padding-right: 5px ;
+    width: 1200px;
+    height: 200px;
+    background-color: red;
+    border-radius: 10px;
+}
+.galery {
+    margin-top: 1rem;
+}
+.container-pic {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 115px;
+}
+.pic1 {
+    height:20rem ;
+    width:20rem ;
+    border-radius: 2rem;
+    border: 5px red solid;
+    background-image: url(picture/don1.webp);
+    background-size: cover;
+    background-position: -150px 0px;
+    background-repeat: no-repeat;
+}
+.pic2 {
+    height:20rem ;
+    width:20rem ;
+    border-radius: 2rem;
+    border: 5px red solid;
+    background-image: url(picture/don2.png);
+    background-size: cover;
+    background-position: -190px 0px;
+    background-repeat: no-repeat;
+}
+.pic3 {
+    height:20rem ;
+    width:20rem ;
+    border-radius: 2rem;
+    border: 5px red solid;
+    background-image: url(picture/don3.webp);
+    background-size: cover;
+    background-position: -110px 0px;
+    background-repeat: no-repeat;
+}
+.foot {
+    margin-top: 1rem;
+    width: 100%;
+    height: 5rem;
+    background-image: url(picture/Manchaland.png);
+    background-size: cover;
+    background-position: 0px -500px;
+    background-repeat: no-repeat;
+    box-shadow: 0px 0px 20px 0px red;
+    display: grid;
+    place-items: center;
+}
+.foot p {
+    color: rgb(4, 29, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    font-size: 2rem;
+}
